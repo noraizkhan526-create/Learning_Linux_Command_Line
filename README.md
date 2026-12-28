@@ -1,4 +1,6 @@
-#  DAY 00 of Learning Linux Command Line
+# Learning Linux Command Line
+
+   # DAY 00
 This repository is about my journey to become good in Linux. I have choosen Linux Command Line book By William Schots.
 In day zero, I learn about author and a very basic introduction of Linux and the contribution of Richard Stallman who wrote the first C-compiler (gcc) bascially starting the GNU project to make free UNIX like operating systems. 
 So should we call linux operating systems as "GNU/LNIUX", Richard Stallman insisted but author William has other views as he stated in his book that there are many other non-GNU contributors to the linux and we should not undermine them so 
