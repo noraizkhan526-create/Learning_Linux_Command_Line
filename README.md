@@ -10,3 +10,12 @@ This book is for everyone, from a developer to a administrator, from a critic to
 
 
 Motive For Linux by Noraiz, "Freedom for all, Linux has been installed".
+
+  # DAY 01 / Chapter 01 completed.
+
+  In the day 02 of learning Linux command line, I completed the first chapter and I am going to provide you a brief summary of the chapter.
+  Start of the Chapter: 
+  --> The chapter started with the introduction to shell and it's brief definition. It came to my knowledge that shell also means "Berne again shell"
+  which is the reference that first shell program "Sh" was written by Bernie, sorry I don't know the full name but all hail to Bernie.
+  --> Then ofcourse, shell is a CLI of linux distributions that give more control and access
+               
