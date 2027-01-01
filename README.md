@@ -1,31 +1,104 @@
-# Learning Linux Command Line
+# Learning the Linux Command Line
 
-   # DAY 00
-This repository is about my journey to become good in Linux. I have choosen Linux Command Line book By William Schots.
-In day zero, I learn about author and a very basic introduction of Linux and the contribution of Richard Stallman who wrote the first C-compiler (gcc) bascially starting the GNU project to make free UNIX like operating systems. 
-So should we call linux operating systems as "GNU/LNIUX", Richard Stallman insisted but author William has other views as he stated in his book that there are many other non-GNU contributors to the linux and we should not undermine them so 
-He called it Linux/GNU as Linux boots first and then everything else stands on it.
-Author told that this book is Linux Centric and divided into four parts.
-This book is for everyone, from a developer to a administrator, from a critic to a lover, from a unserious to a curious mind. Everyone is welcome to learn Linux.
+This repository documents my learning journey through **The Linux Command Line** by William Shotts. I am building a practical understanding of Linux fundamentals, shell commands, file management, and system administration.
 
+> **Goal:** Become confident using the Linux command line for everyday development and system tasks.
 
-Motive For Linux by Noraiz, "Freedom for all, Linux has been installed".
+## Table of Contents
 
-  # DAY 01 / Chapter 01 completed.
+- [About the Project](#about-the-project)
+- [Learning Progress](#learning-progress)
+- [Day-by-Day Notes](#day-by-day-notes)
+- [Useful Commands](#useful-commands)
+- [Resources](#resources)
 
-  In the day 02 of learning Linux command line, I completed the first chapter and I am going to provide you a brief summary of the chapter.
-  Start of the Chapter: 
-    1. The chapter started with the introduction to shell and it's brief definition. It came to my knowledge that shell also means "Berne again shell"
-  which is the reference that first shell program "Sh" was written by Bernie, sorry I don't know the full name but all hail to Bernie.
-    2. Then ofcourse, shell is a CLI of linux distributions that give more control and access
-    3. Since it's just chapter one, we only learn very basic introductory commands and some other concepts, 
-    for example, command like "pwd" which stand for present working directory or current working directory, basically if you are lost in Linux like a travelor in some random unknow place this command is your GPS/Google map. One caution, Google map sometimes don't show the correct path but Linux always works so does the command pwd.
-    4. There's a concept about copy paste in terminal using notepad(in laptop) / mouse in both laptop/pc, which says a windowing system which basically is the engine responsible for the running / support of GUI in Linux distributions give you a feature where you can copy paste through notepad/mouse, OFCOURSE the internet is free or you can just ask a CLANKER on how to do it or maybe refer to the book, Linux one command line.
-    5. Now there's another concept that I really don't understand, I have to look it up and I just read it two-three times, understand shit and skip it cuz don't feel important. So the concept was called "The console behind the curtain" which states that even if there's no terminal running there are several terminals running behind the Graphical desktop, We can access these terminals called virtual terminals or consoles.
-    How to access ? Following the below guidelines:
-    ctrl-alt-f1 to ctrl-alt-f6 .... now every session requires you to login and to switch between them press alt-f1 to alt-f6 and to return to the graphical desktop press
-    alt-f7
-    6. Following command we get an idea about: time , df , uptime , free , exit... yeah lookup these commands by any source of your choice, I ain't teaching you shit.
+## About the Project
 
-    
-               
+Linux is an open-source operating system built from a combination of the Linux kernel and software largely developed for the GNU project. Richard Stallman advocated calling the complete operating system "GNU/Linux," while many people commonly use "Linux." The Linux kernel is the core that starts the system and provides access to the hardware and operating system resources.
+
+This repository follows the book's structure and records:
+
+- Key concepts and definitions
+- Commands as they are learned
+- Short summaries of each chapter
+- Personal observations and practice notes
+
+## Learning Progress
+
+| Status | Section | Topics |
+| :-- | :-- | :-- |
+| Completed | Day 00 | Linux, GNU, Richard Stallman, and the Linux community |
+| Completed | Day 01 / Chapter 1 | The shell, basic commands, and virtual terminals |
+| In progress | Exploring the system | Files, directories, and system navigation |
+
+## Day-by-Day Notes
+
+### Day 00: Introduction
+
+The introduction explains Linux's history and the ideas behind free and open-source software.
+
+- Richard Stallman began the GNU Project and contributed to free software, including the GNU C Compiler (`gcc`).
+- The Linux kernel and GNU software are combined to create a complete operating system.
+- Linux development includes many projects and contributors beyond GNU.
+- The book is Linux-focused and is divided into four main parts.
+
+### Day 01: Chapter 1
+
+#### The Shell
+
+A **shell** is a command-line interface that receives commands and communicates them to the operating system. One of the most common Linux shells is Bash, short for **Bourne Again Shell**, a successor to the original Unix `sh` shell.
+
+The shell provides direct access to the operating system and greater control through text-based commands.
+
+#### Essential Commands
+
+| Command | Purpose |
+| :-- | :-- |
+| `pwd` | Print the current working directory |
+| `ls` | List files and directories |
+| `cd` | Change the current directory |
+| `clear` | Clear the terminal display |
+| `history` | Show previously entered commands |
+| `exit` | Close the current shell session |
+
+#### Virtual Terminals
+
+Many Linux systems run several virtual terminals behind the graphical desktop. These text consoles can be useful for logging in, troubleshooting, or recovering a system.
+
+| Key sequence | Action |
+| :-- | :-- |
+| `Ctrl + Alt + F1` through `F6` | Open virtual console terminals |
+| `Alt + F1` through `F6` | Switch between virtual consoles |
+| `Alt + F7` | Return to the graphical desktop |
+
+Key combinations can vary depending on the distribution and desktop environment.
+
+## Useful Commands
+
+```bash
+# Display the current working directory
+pwd
+
+# List files and directories
+ls
+
+# Change to another directory
+cd /path/to/directory
+
+# Display the disk space available on the filesystem
+df
+
+# Show how long the system has been running
+uptime
+
+# Display memory usage
+free
+
+# Close the current shell
+exit
+```
+
+## Resources
+
+- **Book:** [The Linux Command Line](https://linuxcommand.org/tlcl.php), by William Shotts
+- **Official Linux Command Line resources:** [linuxcommand.org](https://linuxcommand.org/)
